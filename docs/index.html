@@ -55,9 +55,23 @@
     </section>
     <section class="wrap section" aria-labelledby="why-log">
       <h2 id="why-log">Why LOG?</h2>
-      <p class="description">Add up the block subsidies and you get the total issued. Woodcoin’s subsidy follows the pattern of the harmonic series:</p>
+      <p class="description">A blockchain is a log-structured database: new blocks are appended in order. A Merkle tree combines the transaction hashes in each block into a single root stored in the block header. A Merkle proof lets you check that a transaction belongs to the block.</p>
+      <p class="description">LOG also stands for logarithm. Woodcoin’s subsidy follows the harmonic series:</p>
       <p class="formula">1 + 1/2 + 1/3 + 1/4 + … + 1/n</p>
-      <p class="description">The sum of the first <var>n</var> terms grows like the natural logarithm of <var>n</var>. That’s why Woodcoin’s supply grows logarithmically and its unit is called <strong>LOG</strong>. The name also plays on a log of wood.</p>
+      <p class="description">The sum of the first <var>n</var> terms grows like the natural logarithm of <var>n</var>. That’s why Woodcoin’s supply grows logarithmically and its unit is called <strong>LOG</strong>.</p>
+    </section>
+    <section class="wrap section" aria-labelledby="mining-rewards">
+      <h2 id="mining-rewards">Why mining subsidies last longer</h2>
+      <div class="reward-layout">
+        <div>
+          <p class="description">Bitcoin’s block subsidy halves every 210,000 blocks. After ten halvings, it’s about 1/1,024 of the starting subsidy. Woodcoin’s subsidy falls roughly as 1 / block height, so the height has to grow about 1,024-fold for the subsidy to fall by that same factor.</p>
+          <p class="description">That slower decline keeps newly issued LOG contributing to miner pay much longer. <a href="https://www.qu.ai/blog/quai-tokenomics-supply-unlock-schedule#mining-emissions-how-new-quai-and-qi-are-created">Quai Network</a> also uses a logarithm in its mining economics. Its QUAI reward scales with the logarithm of mining difficulty.</p>
+        </div>
+        <figure class="reward-meme">
+          <img src="assets/woodcoin-reward-meme.webp" width="480" height="679" loading="lazy" alt="Drake rejects successive halvings (1/2, 1/4, 1/8) and approves the harmonic sequence (1/2, 1/3, 1/4).">
+          <figcaption>Reward meme from <a href="https://woodcoin.info/">Woodcoin.info</a></figcaption>
+        </figure>
+      </div>
     </section>
     <section class="wrap section" aria-labelledby="software">
       <h2 id="software">Node and wallet software</h2>
