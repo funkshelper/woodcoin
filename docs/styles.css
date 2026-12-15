@@ -63,6 +63,21 @@ h1 { margin-block: .55rem 1rem; font-size: clamp(3.4rem, 9vw, 7.2rem); font-weig
 h2 { margin-bottom: 1rem; font-size: clamp(1.8rem, 4vw, 2.65rem); font-weight: 400; }
 h3 { margin-bottom: .4rem; font-size: 1.15rem; }
 .description { max-width: 66ch; }
+.comparison { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.comparison th, .comparison td {
+  padding: .7rem clamp(.35rem, 2vw, 1rem);
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.comparison thead { background: var(--forest); color: var(--cream); }
+.comparison tbody tr:nth-child(odd) { background: #fffdf6; }
+.formula {
+  margin-block: .85rem;
+  font-family: Georgia, serif;
+  font-size: clamp(1.15rem, 4vw, 1.5rem);
+}
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .card { padding: 1.25rem 1.4rem; border: 1px solid var(--line); border-radius: .5rem; background: #fffdf6; }
 .card p, .resources span, .footer { color: var(--muted); }

@@ -17,6 +17,7 @@
         Woodcoin
       </a>
       <nav aria-label="Main navigation">
+        <a href="#design">Design</a>
         <a href="#software">Software</a>
         <a href="#resources">Resources</a>
       </nav>
@@ -40,8 +41,23 @@
       </div>
     </section>
     <section class="wrap section" aria-labelledby="design">
-      <h2 id="design">How Woodcoin works</h2>
-      <p class="description">Woodcoin uses double Skein proof of work. Its block reward declines roughly in proportion to one divided by the block height, so the cumulative supply grows logarithmically.</p>
+      <h2 id="design">Three ways Woodcoin differs from Bitcoin</h2>
+      <table class="comparison" aria-labelledby="design">
+        <thead>
+          <tr><th scope="col">Feature</th><th scope="col">Woodcoin</th><th scope="col">Bitcoin</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Proof of work</th><td>Double Skein</td><td>Double SHA-256</td></tr>
+          <tr><th scope="row">Signature curve</th><td>prime256v1 (P-256)</td><td>secp256k1</td></tr>
+          <tr><th scope="row">Block subsidy</th><td>Harmonic schedule, roughly proportional to 1 / block height</td><td>Halves every 210,000 blocks</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="wrap section" aria-labelledby="why-log">
+      <h2 id="why-log">Why LOG?</h2>
+      <p class="description">Add up the block subsidies and you get the total issued. Woodcoin’s subsidy follows the pattern of the harmonic series:</p>
+      <p class="formula">1 + 1/2 + 1/3 + 1/4 + … + 1/n</p>
+      <p class="description">The sum of the first <var>n</var> terms grows like the natural logarithm of <var>n</var>. That’s why Woodcoin’s supply grows logarithmically and its unit is called <strong>LOG</strong>. The name also plays on a log of wood.</p>
     </section>
     <section class="wrap section" aria-labelledby="software">
       <h2 id="software">Node and wallet software</h2>
