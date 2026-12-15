@@ -63,6 +63,16 @@ h1 { margin-block: .55rem 1rem; font-size: clamp(3.4rem, 9vw, 7.2rem); font-weig
 h2 { margin-bottom: 1rem; font-size: clamp(1.8rem, 4vw, 2.65rem); font-weight: 400; }
 h3 { margin-bottom: .4rem; font-size: 1.15rem; }
 .description { max-width: 66ch; }
+.description + .description { margin-top: .8rem; }
+.reward-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem 2.5rem;
+}
+.reward-meme { margin: 0; max-width: 13rem; }
+.reward-meme img { display: block; width: 100%; height: auto; border-radius: .4rem; }
+.reward-meme figcaption { margin-top: .35rem; color: var(--muted); font-size: .85rem; }
 .comparison { width: 100%; border-collapse: collapse; table-layout: fixed; }
 .comparison th, .comparison td {
   padding: .7rem clamp(.35rem, 2vw, 1rem);
@@ -86,7 +96,7 @@ h3 { margin-bottom: .4rem; font-size: 1.15rem; }
 .footer { gap: .5rem 1.5rem; justify-content: space-between; padding-block: 1.5rem; font-size: .85rem; }
 
 @media (max-width: 44rem) {
-  .hero-grid { grid-template-columns: 1fr; }
+  .hero-grid, .reward-layout { grid-template-columns: 1fr; }
   .art { width: min(72vw, 17rem); }
 }
 

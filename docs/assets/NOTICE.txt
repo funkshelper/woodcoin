@@ -4,3 +4,8 @@ The emblem is from the Woodcoin.org website source by PHM.
 
 Source: https://github.com/funkshelper/woodcoin-dot-org/blob/1d577264947106f2c7650a8f40bffff3c071aa6f/live/img/logo-alpha.png
 Upstream license and notices: https://github.com/funkshelper/woodcoin-dot-org/blob/1d577264947106f2c7650a8f40bffff3c071aa6f/LICENSE
+
+Mining reward meme
+
+Source: https://woodcoin.info/wp-content/uploads/2023/08/drake-woodcoin3-724x1024.png
+Adaptation: resized and encoded as WebP for this site.
