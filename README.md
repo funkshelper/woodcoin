@@ -6,7 +6,10 @@ This repository contains the long-running Woodcoin full node and wallet. It incl
 
 ## Project resources
 
-- [Woodcoin whitepaper](doc/woodcoin.pdf)
+- [Woodcoin.info](https://woodcoin.info/), the Woodcoin (LOG) resource hub
+- [Twigchain](https://twigchain.com/), a Woodcoin block explorer
+- [Woodcoin whitepaper on viXra](https://vixra.org/abs/1602.0033) ([PDF in this repository](doc/woodcoin.pdf))
+- [Original BitcoinTalk announcement and discussion](https://bitcointalk.org/index.php?topic=831003.0)
 - [Woodcoin Core](https://github.com/funkshelper/woodcore), a Bitcoin Core–based client for the same network
 - [Earlier woodcoin.org site files](https://github.com/funkshelper/woodcoin-dot-org)
 - [Woodcoin.org](https://woodcoin.org/)
