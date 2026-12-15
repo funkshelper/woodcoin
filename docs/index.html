@@ -19,6 +19,7 @@
       <nav aria-label="Main navigation">
         <a href="#design">Design</a>
         <a href="#software">Software</a>
+        <a href="#network">Network</a>
         <a href="#resources">Resources</a>
       </nav>
     </div>
@@ -85,6 +86,36 @@
           <p>A Bitcoin Core–based full node and wallet for the Woodcoin network, with SegWit support.</p>
         </article>
       </div>
+    </section>
+    <section class="wrap section" aria-labelledby="mobile-wallets">
+      <h2 id="mobile-wallets">Mobile wallets</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Android SPV Woodcoin Wallet</h3>
+          <p><a href="https://play.google.com/store/apps/details?id=de.woodcoin.wallet">Get it on Google Play</a></p>
+        </article>
+        <article class="card">
+          <h3>Lough Wallet for iOS</h3>
+          <p><a href="https://github.com/RobertStuff/logwallet/tree/woodcoin">View the Woodcoin wallet source</a>. The U.S. App Store listing is currently unavailable.</p>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" aria-labelledby="network">
+      <h2 id="network">Genesis block and network settings</h2>
+      <p class="description">Woodcoin’s first mainnet block has height 0 and a timestamp of <time datetime="2014-10-20T15:02:04Z">October 20, 2014 at 15:02:04 UTC</time>. It issued 0 LOG and referenced Bitcoin block 326,173 in its coinbase message.</p>
+      <table class="comparison" aria-label="Woodcoin network settings">
+        <thead>
+          <tr><th scope="col">Setting</th><th scope="col">Value</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Mainnet genesis block hash</th><td><code>30758383eae55ae5c7752b73388c1c85bdfbe930ad25ad877252841ed1e734a4</code></td></tr>
+          <tr><th scope="row">P2P port</th><td>8338 mainnet, 18338 testnet</td></tr>
+          <tr><th scope="row">RPC port</th><td>9338 mainnet, 19338 testnet</td></tr>
+          <tr><th scope="row">Target block interval</th><td>2 minutes</td></tr>
+          <tr><th scope="row">Difficulty retarget interval</th><td>Every 30 blocks (1 hour at the target block rate)</td></tr>
+        </tbody>
+      </table>
+      <p><a href="https://github.com/funkshelper/woodcoin/blob/25a8ec8632ae5cff73a37cada24277e2e37b2a89/src/main.cpp#L2709-L2739">Genesis block in the node source</a></p>
     </section>
     <section class="wrap section" aria-labelledby="resources">
       <h2 id="resources">Project resources</h2>
