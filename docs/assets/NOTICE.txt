@@ -9,3 +9,10 @@ Mining reward meme
 
 Source: https://woodcoin.info/wp-content/uploads/2023/08/drake-woodcoin3-724x1024.png
 Adaptation: resized and encoded as WebP for this site.
+
+Woodcoin logo morph
+
+The animation transitions from the wooden emblem documented above to the green 木 mark published on Woodcoin.info.
+
+Green mark source: https://woodcoin.info/wp-content/uploads/2022/02/log-logo.png
+Adaptation: removed the white background, aligned the two marks, and encoded the transition as animated WebP.

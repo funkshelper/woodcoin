@@ -57,7 +57,8 @@ h1 { margin-block: .55rem 1rem; font-size: clamp(3.4rem, 9vw, 7.2rem); font-weig
   border-radius: 50%;
   background: repeating-radial-gradient(circle, transparent 0 21px, #e6d6a826 22px 23px);
 }
-.art img { width: 72%; height: auto; filter: drop-shadow(0 .9rem 1.1rem #071d14aa); }
+.art picture { width: 72%; }
+.art img { display: block; width: 100%; height: auto; filter: drop-shadow(0 .9rem 1.1rem #071d14aa); }
 
 .section { padding-block: clamp(1.8rem, 5vw, 3.5rem); border-bottom: 1px solid var(--line); }
 h2 { margin-bottom: 1rem; font-size: clamp(1.8rem, 4vw, 2.65rem); font-weight: 400; }
