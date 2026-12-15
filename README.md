@@ -1,84 +1,54 @@
-# Woodcoins 
+# Woodcoin
 
-This is the ultra-stable backbone full node and wallet for woodcoin,
-the project aiming to be the longest lived and cheapest public blockchain.  
+Woodcoin is an open-source, peer-to-peer digital currency launched in October 2014. Its unit is LOG. It uses double Skein proof of work and a block reward that follows a harmonic series, so the total supply grows logarithmically.
 
-> openssl version
-OpenSSL 1.1.0g  2 Nov 2017
+This repository contains the long-running Woodcoin full node and wallet. It includes the command-line daemon (`woodcoind`) and the Qt desktop wallet (`woodcoin-qt`).
 
-If you have OpenSSL v. 1.0.x please use the "woodcoin-openssl-1.0" version of this repository located here:  
-http://github.com/funkshelper/woodcoin-openssl-1.0.git
+## Project resources
 
+- [Woodcoin whitepaper](doc/woodcoin.pdf)
+- [Woodcoin Core](https://github.com/funkshelper/woodcore), a Bitcoin Core–based client for the same network
+- [Earlier woodcoin.org site files](https://github.com/funkshelper/woodcoin-dot-org)
+- [Woodcoin.org](https://woodcoin.org/)
 
-============================================
+## Build and run
 
-The Woodcoin block chain is a log structured database.
+This branch's build instructions target OpenSSL 1.1 and Qt 4. For OpenSSL 1.0.x, see [woodcoin-openssl-1.0](https://github.com/funkshelper/woodcoin-openssl-1.0). See [the build notes](doc/) for platform-specific details.
 
-The money supply is logarithmic.
+The original Debian-style dependency list is:
 
-The unit is log.
+```sh
+sudo apt-get install git build-essential libboost-all-dev libssl-dev qt-sdk libdb-dev libdb++-dev libminiupnpc-dev libqrencode-dev
+```
 
-Dedicated to Log, Twig, Chip, Woody, and the rest of all y'all.  
- 
-============================================
-
-Technical Details:
-
-* RPC Port = 9338
-
-* P2P Ports = 8338 (testnet 18338)
-
-* In Wallet mining/logging = Console, "setgenerate true"
-
-* 120 Second Block Target, Diff Retarget every 1 hour
-
-* 30 Confirms for spendable-coins
-
-* Block reward = Harmonic Series
-
-* 1000000/nHeight logs  (after first 100 blocks which form unspendable forest of 5187377 logs) 
-
-* Money Supply = 1000000*(log(nHeight) + gamma)     gamma=Euler-Mascheroni constant 
-
-* ECDSA curve: X9_62_prime256v1 
-
-* Algo = Pure Skein (double skein) Bruce Schneier is a lumberjack and NSA didn't choose this algo.
-
-=============================================
-Build Instructions
-
-You will need these dependencies or equivalent:
-
->>>>>>
-
-sudo apt-get install git build-essential libboost-all-dev libssl-dev qt-sdk libdb-dev libdb++-dev libminiupnpc-dev libqrencode-dev 
-
-
->>>>>>
-
-Get the source with this command:
-
+```sh
 git clone https://github.com/funkshelper/woodcoin.git
+cd woodcoin
+```
 
-To build woodcoin-qt issue “qmake” and then “make“.  qt4 is required, on some systems you may need to issue “export QT_SELECT=qt4” to ensure the proper version is used.
+To build the desktop wallet, run `qmake` and then `make` from the repository root. If your system has more than one version of Qt, you may need to run `export QT_SELECT=qt4` first.
 
-To build woodcoind by itself navigate to /src/ and issue make -f makefile.unix.
+To build the daemon on Unix, run `make -f makefile.unix` from `src/`.
 
---------------------------------------------
-## Mining (Woodcutting)
+### Mining (woodcutting)
 
-To start woodcutting with woodcoind, simply launch it like this: 
+With the daemon running, issue `./woodcoind setgenerate true`. In the desktop wallet, open the debug console from the Help menu and enter `setgenerate true`.
 
-```./woodcoind setgenerate true```
+## Network parameters
 
-For the graphical client, simply go into the debug window (under Help) and type:
+| Parameter | Value |
+| --- | --- |
+| RPC port | 9338 |
+| P2P port | 8338 (testnet 18338) |
+| Target block interval | 120 seconds |
+| Difficulty retarget interval | 1 hour |
+| Confirmations before mined coins are spendable | 30 |
+| Proof of work | Double Skein |
+| ECDSA curve | `X9_62_prime256v1` |
 
-```setgenerate true```
+After the first 100 blocks, which form the unspendable forest of 5,187,377 LOG, the block reward is approximately `1,000,000 / block height` LOG. The cumulative harmonic series grows approximately as `1,000,000 × (ln(block height) + γ)`, where γ is the Euler–Mascheroni constant.
 
-=============================================
-
-
-## Changelog:
+## Changelog
 
 * v1.0 - Baruk Khazad!  Woodcutting for the masses.
 
@@ -88,4 +58,4 @@ For the graphical client, simply go into the debug window (under Help) and type:
 
 * v1.2 - Edit for building for latest boost, c17 libraries
 
-### Visit Woodcoin.org for more information. 
+Dedicated to Log, Twig, Chip, Woody, and the rest of all y'all.
