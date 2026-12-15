@@ -18,9 +18,31 @@ a:hover { text-decoration-thickness: .14em; }
 a:focus-visible { outline: .16rem solid currentColor; outline-offset: .3rem; }
 h1, h2, h3, p { margin: 0; }
 h1, h2 { font-family: Georgia, serif; line-height: 1.04; }
+html[lang="zh-CN"] { font-family: system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+html[lang="zh-CN"] h1, html[lang="zh-CN"] h2 {
+  font-family: "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  line-height: 1.18;
+  letter-spacing: 0;
+}
 .wrap { width: min(100% - 3rem, 68rem); margin-inline: auto; }
 
 .masthead { background: var(--dark); color: var(--cream); }
+.language-bar { display: flex; justify-content: center; padding: .65rem 1rem; border-bottom: 1px solid #fff9e926; }
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  min-width: 7rem;
+  padding: .35rem 1.25rem;
+  border-radius: .35rem;
+  background: var(--gold);
+  color: var(--dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+.language-switch:hover { text-decoration: underline; }
+.language-switch:focus-visible { outline-color: var(--cream); }
 .topbar, .topbar nav, .brand, .actions, .footer { display: flex; align-items: center; flex-wrap: wrap; }
 .topbar { justify-content: space-between; padding-block: .8rem; gap: .65rem 2rem; }
 .topbar nav { gap: .5rem 1.4rem; }

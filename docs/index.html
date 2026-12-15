@@ -1,26 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Woodcoin (LOG) is an open-source digital currency with a logarithmic supply. Find the whitepaper, node software, and block explorer.">
+  <meta name="description" content="木币（Woodcoin，LOG）是一种供应量按对数增长的开源数字货币。查阅白皮书、节点软件和区块浏览器。">
   <meta name="theme-color" content="#17372d">
-  <title>Woodcoin (LOG)</title>
+  <title>木币 Woodcoin（LOG）</title>
+  <link rel="alternate" hreflang="en" href="en/">
   <link rel="icon" href="assets/woodcoin.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="masthead">
+    <nav class="language-bar" aria-label="语言">
+      <a class="language-switch" href="en/" hreflang="en" lang="en">English</a>
+    </nav>
     <div class="wrap topbar">
       <a class="brand" href="./">
         <img src="assets/woodcoin.png" alt="" width="32" height="32">
-        Woodcoin
+        木币 Woodcoin
       </a>
-      <nav aria-label="Main navigation">
-        <a href="#design">Design</a>
-        <a href="#software">Software</a>
-        <a href="#network">Network</a>
-        <a href="#resources">Resources</a>
+      <nav aria-label="主导航">
+        <a href="#design">设计</a>
+        <a href="#software">软件</a>
+        <a href="#network">网络</a>
+        <a href="#resources">资源</a>
       </nav>
     </div>
   </header>
@@ -28,111 +32,111 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <p class="label">Open source since 2014</p>
-          <h1>Woodcoin</h1>
-          <p class="intro">A peer-to-peer digital currency with a logarithmic supply. Its unit is LOG.</p>
+          <p class="label">自 2014 年起开源</p>
+          <h1>木币</h1>
+          <p class="intro">木币（Woodcoin）是一种点对点数字货币，供应量按对数增长，计量单位为 LOG。</p>
           <div class="actions">
-            <a class="button primary" href="https://vixra.org/abs/1602.0033">Read the whitepaper</a>
-            <a class="button secondary" href="https://twigchain.com/">Explore the blockchain</a>
+            <a class="button primary" href="https://vixra.org/abs/1708.0339">阅读中文版白皮书</a>
+            <a class="button secondary" href="https://twigchain.com/">查看区块链</a>
           </div>
         </div>
         <div class="art">
           <picture>
             <source srcset="assets/woodcoin-logo-morph.webp" type="image/webp" media="(prefers-reduced-motion: no-preference)">
-            <img src="assets/woodcoin.png" alt="Woodcoin emblem" width="300" height="300">
+            <img src="assets/woodcoin.png" alt="木币标志" width="300" height="300">
           </picture>
         </div>
       </div>
     </section>
     <section class="wrap section" aria-labelledby="design">
-      <h2 id="design">Three ways Woodcoin differs from Bitcoin</h2>
+      <h2 id="design">木币与比特币的三项区别</h2>
       <table class="comparison" aria-labelledby="design">
         <thead>
-          <tr><th scope="col">Feature</th><th scope="col">Woodcoin</th><th scope="col">Bitcoin</th></tr>
+          <tr><th scope="col">特性</th><th scope="col">木币</th><th scope="col">比特币</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Proof of work</th><td>Double Skein</td><td>Double SHA-256</td></tr>
-          <tr><th scope="row">Signature curve</th><td>prime256v1 (P-256)</td><td>secp256k1</td></tr>
-          <tr><th scope="row">Block subsidy</th><td>Harmonic schedule, roughly proportional to 1 / block height</td><td>Halves every 210,000 blocks</td></tr>
+          <tr><th scope="row">工作量证明</th><td>双重 Skein</td><td>双重 SHA-256</td></tr>
+          <tr><th scope="row">签名用椭圆曲线</th><td>prime256v1 (P-256)</td><td>secp256k1</td></tr>
+          <tr><th scope="row">区块补贴</th><td>按调和级数递减，约与区块高度的倒数成正比</td><td>每 210,000 个区块减半一次</td></tr>
         </tbody>
       </table>
     </section>
     <section class="wrap section" aria-labelledby="why-log">
-      <h2 id="why-log">Why LOG?</h2>
-      <p class="description">A blockchain is a log-structured database: new blocks are appended in order. A Merkle tree combines the transaction hashes in each block into a single root stored in the block header. A Merkle proof lets you check that a transaction belongs to the block.</p>
-      <p class="description">LOG also stands for logarithm. Woodcoin’s subsidy follows the harmonic series:</p>
+      <h2 id="why-log">为什么叫 LOG？</h2>
+      <p class="description">区块链是一种日志结构（log-structured）的数据库，新区块按顺序追加。每个区块的交易哈希通过默克尔树（Merkle tree）汇总为一个根哈希，存入区块头。借助默克尔证明，可以验证某笔交易是否包含在该区块中。</p>
+      <p class="description">LOG 也指对数（logarithm）。木币的区块补贴遵循调和级数：</p>
       <p class="formula">1 + 1/2 + 1/3 + 1/4 + … + 1/n</p>
-      <p class="description">The sum of the first <var>n</var> terms grows like the natural logarithm of <var>n</var>. That’s why Woodcoin’s supply grows logarithmically and its unit is called <strong>LOG</strong>.</p>
+      <p class="description">前 <var>n</var> 项的和大致按 <var>n</var> 的自然对数增长。因此，木币的供应量按对数增长，计量单位也由此得名 <strong>LOG</strong>。</p>
     </section>
     <section class="wrap section" aria-labelledby="mining-rewards">
-      <h2 id="mining-rewards">Why mining subsidies last longer</h2>
+      <h2 id="mining-rewards">为什么挖矿补贴能持续更久</h2>
       <div class="reward-layout">
         <div>
-          <p class="description">Bitcoin’s block subsidy halves every 210,000 blocks. After ten halvings, it’s about 1/1,024 of the starting subsidy. Woodcoin’s subsidy falls roughly as 1 / block height, so the height has to grow about 1,024-fold for the subsidy to fall by that same factor.</p>
-          <p class="description">That slower decline keeps newly issued LOG contributing to miner pay much longer. <a href="https://www.qu.ai/blog/quai-tokenomics-supply-unlock-schedule#mining-emissions-how-new-quai-and-qi-are-created">Quai Network</a> also uses a logarithm in its mining economics. Its QUAI reward scales with the logarithm of mining difficulty.</p>
+          <p class="description">比特币的区块补贴每 210,000 个区块减半一次。十次减半后，补贴约为初始值的 1/1,024。木币的区块补贴约与区块高度的倒数成正比。因此，以某一高度为基准，区块高度约需增至原来的 1,024 倍，补贴才会降至该高度时的 1/1,024。</p>
+          <p class="description">这种递减方式让新发行的 LOG 能在更长的时间内继续为矿工提供收入。 <a href="https://www.qu.ai/blog/quai-tokenomics-supply-unlock-schedule#mining-emissions-how-new-quai-and-qi-are-created">Quai Network</a> 的挖矿机制也用到了对数。QUAI 奖励与挖矿难度的对数成正比。</p>
         </div>
         <figure class="reward-meme">
-          <img src="assets/woodcoin-reward-meme.webp" width="480" height="679" loading="lazy" alt="Drake rejects successive halvings (1/2, 1/4, 1/8) and approves the harmonic sequence (1/2, 1/3, 1/4).">
-          <figcaption>Reward meme from <a href="https://woodcoin.info/">Woodcoin.info</a></figcaption>
+          <img src="assets/woodcoin-reward-meme.webp" width="480" height="679" loading="lazy" alt="德雷克摆手拒绝依次减半的数列（1/2、1/4、1/8），并点头赞同调和数列（1/2、1/3、1/4）。">
+          <figcaption>挖矿补贴趣图来源：<a href="https://woodcoin.info/">Woodcoin.info</a></figcaption>
         </figure>
       </div>
     </section>
     <section class="wrap section" aria-labelledby="software">
-      <h2 id="software">Node and wallet software</h2>
+      <h2 id="software">节点与钱包软件</h2>
       <div class="cards">
         <article class="card">
           <h3><a href="https://github.com/funkshelper/woodcoin">Woodcoin</a></h3>
-          <p>The original full node, with the <code>woodcoind</code> daemon and Qt desktop wallet.</p>
+          <p>原版全节点，包含 <code>woodcoind</code> 守护进程与 Qt 桌面钱包。</p>
         </article>
         <article class="card">
           <h3><a href="https://github.com/funkshelper/woodcore">Woodcoin Core</a></h3>
-          <p>A Bitcoin Core–based full node and wallet for the Woodcoin network, with SegWit support.</p>
+          <p>基于 Bitcoin Core 的木币全节点和钱包，支持隔离见证（SegWit）。</p>
         </article>
       </div>
     </section>
     <section class="wrap section" aria-labelledby="mobile-wallets">
-      <h2 id="mobile-wallets">Mobile wallets</h2>
+      <h2 id="mobile-wallets">移动端钱包</h2>
       <div class="cards">
         <article class="card">
-          <h3>Android SPV Woodcoin Wallet</h3>
-          <p><a href="https://play.google.com/store/apps/details?id=de.woodcoin.wallet">Get it on Google Play</a></p>
+          <h3>Android 木币 SPV 钱包</h3>
+          <p><a href="https://play.google.com/store/apps/details?id=de.woodcoin.wallet">前往 Google Play 下载</a></p>
         </article>
         <article class="card">
-          <h3>Lough Wallet for iOS</h3>
-          <p><a href="https://github.com/RobertStuff/logwallet/tree/woodcoin">View the Woodcoin wallet source</a>. The U.S. App Store listing is currently unavailable.</p>
+          <h3>iOS 版 Lough Wallet</h3>
+          <p><a href="https://github.com/RobertStuff/logwallet/tree/woodcoin">查看木币钱包源代码</a>。美国区 App Store 的应用页面目前无法访问。</p>
         </article>
       </div>
     </section>
     <section class="wrap section" aria-labelledby="network">
-      <h2 id="network">Genesis block and network settings</h2>
-      <p class="description">Woodcoin’s first mainnet block has height 0 and a timestamp of <time datetime="2014-10-20T15:02:04Z">October 20, 2014 at 15:02:04 UTC</time>. It issued 0 LOG and referenced Bitcoin block 326,173 in its coinbase message.</p>
-      <table class="comparison" aria-label="Woodcoin network settings">
+      <h2 id="network">创世区块与网络参数</h2>
+      <p class="description">木币主网的创世区块高度为 0，时间戳为 <time datetime="2014-10-20T15:02:04Z">2014 年 10 月 20 日 15:02:04（UTC）</time>。该区块发行了 0 LOG，其 coinbase 交易中的留言引用了比特币第 326,173 号区块。</p>
+      <table class="comparison" aria-label="木币网络参数">
         <thead>
-          <tr><th scope="col">Setting</th><th scope="col">Value</th></tr>
+          <tr><th scope="col">参数</th><th scope="col">数值</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Mainnet genesis block hash</th><td><code>30758383eae55ae5c7752b73388c1c85bdfbe930ad25ad877252841ed1e734a4</code></td></tr>
-          <tr><th scope="row">P2P port</th><td>8338 mainnet, 18338 testnet</td></tr>
-          <tr><th scope="row">RPC port</th><td>9338 mainnet, 19338 testnet</td></tr>
-          <tr><th scope="row">Target block interval</th><td>2 minutes</td></tr>
-          <tr><th scope="row">Difficulty retarget interval</th><td>Every 30 blocks (1 hour at the target block rate)</td></tr>
+          <tr><th scope="row">主网创世区块哈希</th><td><code>30758383eae55ae5c7752b73388c1c85bdfbe930ad25ad877252841ed1e734a4</code></td></tr>
+          <tr><th scope="row">P2P 端口</th><td>主网 8338，测试网 18338</td></tr>
+          <tr><th scope="row">RPC 端口</th><td>主网 9338，测试网 19338</td></tr>
+          <tr><th scope="row">目标出块间隔</th><td>2 分钟</td></tr>
+          <tr><th scope="row">难度调整间隔</th><td>每 30 个区块（按目标出块间隔约 1 小时）</td></tr>
         </tbody>
       </table>
-      <p><a href="https://github.com/funkshelper/woodcoin/blob/25a8ec8632ae5cff73a37cada24277e2e37b2a89/src/main.cpp#L2709-L2739">Genesis block in the node source</a></p>
+      <p><a href="https://github.com/funkshelper/woodcoin/blob/25a8ec8632ae5cff73a37cada24277e2e37b2a89/src/main.cpp#L2709-L2739">在节点源代码中查看创世区块</a></p>
     </section>
     <section class="wrap section" aria-labelledby="resources">
-      <h2 id="resources">Project resources</h2>
+      <h2 id="resources">项目资源</h2>
       <ul class="resources">
-        <li><a href="https://woodcoin.info/">Woodcoin.info</a><span>Wallets, documentation, and community links</span></li>
-        <li><a href="https://woodcoin.info/2022/11/28/archive-of-posts-to-woodcoin-info/">Woodcoin.info blog archive</a><span>Collected posts from the original blog</span></li>
-        <li><a href="resources.html">Resource directory</a><span>Woodcoin tools, translations, source code, and other coins in the Satoshi codebase family</span></li>
-        <li><a href="https://bitcointalk.org/index.php?topic=831003.0">BitcoinTalk</a><span>The original announcement and discussion</span></li>
+        <li><a href="https://woodcoin.info/">Woodcoin.info</a><span>钱包、文档与社区链接</span></li>
+        <li><a href="https://woodcoin.info/2022/11/28/archive-of-posts-to-woodcoin-info/">Woodcoin.info 博客存档</a><span>原博客文章汇编</span></li>
+        <li><a href="resources.html">资源目录</a><span>木币工具、译本、源代码及源自中本聪代码库的其他币种</span></li>
+        <li><a href="https://bitcointalk.org/index.php?topic=831003.0">BitcoinTalk</a><span>最初的项目公告与讨论</span></li>
       </ul>
     </section>
   </main>
   <footer class="wrap footer">
-    <a href="https://github.com/funkshelper/woodcoin">Woodcoin on GitHub</a>
-    <a href="https://github.com/funkshelper/woodcoin-dot-org/blob/1d577264947106f2c7650a8f40bffff3c071aa6f/live/img/logo-alpha.png">Original emblem source</a>
+    <a href="https://github.com/funkshelper/woodcoin">GitHub 上的木币项目</a>
+    <a href="https://github.com/funkshelper/woodcoin-dot-org/blob/1d577264947106f2c7650a8f40bffff3c071aa6f/live/img/logo-alpha.png">原版木币标志来源</a>
   </footer>
 </body>
 </html>
